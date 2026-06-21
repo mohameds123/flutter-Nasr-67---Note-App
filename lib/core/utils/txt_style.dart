@@ -17,4 +17,9 @@ class TxtStyle {
     fontSize: 24,
     fontWeight: FontWeight.bold,
   );
+  static final TextStyle noteTxtStyle = TextStyle(
+    color: ColorsManager.scoundry,
+    fontSize: 16,
+    fontWeight: FontWeight.w600,
+  );
 }

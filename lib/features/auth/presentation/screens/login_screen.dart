@@ -8,6 +8,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../core/widgets/app_txt_field.dart';
+import '../../../createnote/presentation/create_screen.dart';
 import '../../../home/presentaion/home_screen.dart';
 
 class LoginScreen extends StatelessWidget {
@@ -25,7 +26,7 @@ class LoginScreen extends StatelessWidget {
           if (state is AuthSuccessState) {
             Navigator.pushReplacement(
               context,
-              MaterialPageRoute(builder: (context) => HomeScreen()),
+              MaterialPageRoute(builder: (context) => CreateNoteScreen()),
             );
             ScaffoldMessenger.of(
               context,
